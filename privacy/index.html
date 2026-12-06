@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Breezely</title>
+  <style>
+    :root { --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #475569; --accent: #0f766e; --border: #e2e8f0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); margin: 0; padding: 40px 16px; line-height: 1.65; }
+    .container { max-width: 780px; margin: 0 auto; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+    h1 { margin-top: 0; font-size: 1.85rem; }
+    h2 { margin-top: 28px; font-size: 1.2rem; color: var(--text); }
+    p, li { color: var(--muted); }
+    ul { padding-left: 20px; }
+    .meta { font-size: 0.9rem; color: var(--muted); margin-bottom: 24px; }
+    a { color: var(--accent); }
+    footer { margin-top: 32px; font-size: 0.875rem; color: var(--muted); border-top: 1px solid var(--border); padding-top: 16px; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>Privacy Policy</h1>
+    <p class="meta"><strong>App:</strong> Breezely — Bulk AI Product &amp; Variant Creator &nbsp;|&nbsp; <strong>Last Updated:</strong> December 6, 2026</p>
+
+    <p>Breezely ("we", "our", or "the App") provides AI-assisted product catalog creation and variant management for Shopify merchants. This Privacy Policy describes what information we access, how we use it, and how it is protected.</p>
+
+    <h2>1. Information We Access from Shopify</h2>
+    <p>When you install Breezely from the Shopify App Store, we request only the permissions required to create and manage your product catalog:</p>
+    <ul>
+      <li><strong>Products (<code>read_products</code>, <code>write_products</code>):</strong> To create draft or active products, titles, descriptions, tags, product types, variants, and attach product images in your Shopify store.</li>
+      <li><strong>Inventory (<code>read_inventory</code>, <code>write_inventory</code>):</strong> To set initial stock quantities, unit costs, and HS tariff codes on variants you create through the App.</li>
+      <li><strong>Basic Store Metadata:</strong> Your <code>.myshopify.com</code> domain, store currency, and app subscription/billing status.</li>
+    </ul>
+
+    <h2>2. Customer Personal Data (PII)</h2>
+    <p><strong>Breezely does not collect, access, or store any of your customers' personal data</strong> (such as customer names, emails, addresses, phone numbers, or order histories). We do not request <code>read_customers</code> or <code>read_orders</code> scopes.</p>
+
+    <h2>3. Product Images &amp; AI Processing</h2>
+    <ul>
+      <li>Product images you upload into Breezely are temporarily staged in Google Cloud Storage (isolated under your store domain prefix) and analyzed by Google Gemini AI solely to generate product titles, descriptions, product types, and tags for your catalog.</li>
+      <li>We do not sell your product images or store data to third parties.</li>
+      <li>Staged upload files in Google Cloud Storage are automatically deleted after <strong>14 days</strong> via bucket lifecycle policies.</li>
+    </ul>
+
+    <h2>4. Data Retention &amp; Deletion (GDPR Compliance)</h2>
+    <ul>
+      <li><strong>App Uninstall (<code>app/uninstalled</code>):</strong> Active store sessions are purged immediately and in-flight background batches are halted.</li>
+      <li><strong>Shop Redaction (<code>shop/redact</code>):</strong> Following Shopify's mandatory GDPR shop redaction webhook (48 hours after uninstall), all stored batch records, staged images, settings, and sessions associated with your store are permanently deleted.</li>
+      <li><strong>Customer Data Requests (<code>customers/data_request</code>, <code>customers/redact</code>):</strong> Because Breezely stores no customer PII, no customer personal data is retained.</li>
+    </ul>
+
+    <h2>5. Security</h2>
+    <p>All data in transit is encrypted via HTTPS/TLS. Pre-signed upload URLs are time-limited (15 minutes) and scoped strictly to your store's storage prefix. All Shopify webhooks and embedded admin requests are verified using HMAC/JWT authentication.</p>
+
+    <h2>6. Contact Us</h2>
+    <p>If you have questions about this Privacy Policy or wish to request immediate data deletion, contact us at <a href="mailto:breezelylabs@gmail.com">breezelylabs@gmail.com</a>.</p>
+
+    <footer>
+      <a href="../">Legal Home</a> &nbsp;·&nbsp; <a href="../terms/">Terms of Service</a>
+    </footer>
+  </main>
+</body>
+</html>
